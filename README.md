@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/Ansh2925/leetcode_solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3908-valid-digit-number](https://github.com/Ansh2925/leetcode_solutions/tree/master/3908-valid-digit-number) |
 | [3945-digit-frequency-score](https://github.com/Ansh2925/leetcode_solutions/tree/master/3945-digit-frequency-score) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/Ansh2925/leetcode_solutions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Enumeration
 |  |
 | ------- |
@@ -330,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/Ansh2925/leetcode_solutions/tree/master/0881-boats-to-save-people) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Ansh2925/leetcode_solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Ansh2925/leetcode_solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/Ansh2925/leetcode_solutions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Counting Sort
 |  |
 | ------- |
