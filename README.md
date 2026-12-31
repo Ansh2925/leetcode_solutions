@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Ansh2925/leetcode_solutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Ansh2925/leetcode_solutions/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/Ansh2925/leetcode_solutions/tree/master/0051-n-queens) |
+| [0055-jump-game](https://github.com/Ansh2925/leetcode_solutions/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/Ansh2925/leetcode_solutions/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Ansh2925/leetcode_solutions/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Ansh2925/leetcode_solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -279,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Ansh2925/leetcode_solutions/tree/master/0022-generate-parentheses) |
+| [0055-jump-game](https://github.com/Ansh2925/leetcode_solutions/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ansh2925/leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Ansh2925/leetcode_solutions/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/Ansh2925/leetcode_solutions/tree/master/0392-is-subsequence) |
@@ -379,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Ansh2925/leetcode_solutions/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/Ansh2925/leetcode_solutions/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/Ansh2925/leetcode_solutions/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/Ansh2925/leetcode_solutions/tree/master/0561-array-partition) |
 | [0860-lemonade-change](https://github.com/Ansh2925/leetcode_solutions/tree/master/0860-lemonade-change) |
