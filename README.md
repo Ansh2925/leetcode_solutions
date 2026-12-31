@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Ansh2925/leetcode_solutions/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/Ansh2925/leetcode_solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Ansh2925/leetcode_solutions/tree/master/0040-combination-sum-ii) |
+| [0045-jump-game-ii](https://github.com/Ansh2925/leetcode_solutions/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Ansh2925/leetcode_solutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Ansh2925/leetcode_solutions/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/Ansh2925/leetcode_solutions/tree/master/0051-n-queens) |
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Ansh2925/leetcode_solutions/tree/master/0022-generate-parentheses) |
+| [0045-jump-game-ii](https://github.com/Ansh2925/leetcode_solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Ansh2925/leetcode_solutions/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ansh2925/leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Ansh2925/leetcode_solutions/tree/master/0198-house-robber) |
@@ -381,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Ansh2925/leetcode_solutions/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/Ansh2925/leetcode_solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Ansh2925/leetcode_solutions/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/Ansh2925/leetcode_solutions/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/Ansh2925/leetcode_solutions/tree/master/0561-array-partition) |
