@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Ansh2925/leetcode_solutions/tree/master/0009-palindrome-number) |
+| [0043-multiply-strings](https://github.com/Ansh2925/leetcode_solutions/tree/master/0043-multiply-strings) |
 | [0066-plus-one](https://github.com/Ansh2925/leetcode_solutions/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Ansh2925/leetcode_solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Ansh2925/leetcode_solutions/tree/master/0069-sqrtx) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ansh2925/leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Ansh2925/leetcode_solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Ansh2925/leetcode_solutions/tree/master/0022-generate-parentheses) |
+| [0043-multiply-strings](https://github.com/Ansh2925/leetcode_solutions/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/Ansh2925/leetcode_solutions/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Ansh2925/leetcode_solutions/tree/master/0067-add-binary) |
 | [0242-valid-anagram](https://github.com/Ansh2925/leetcode_solutions/tree/master/0242-valid-anagram) |
@@ -147,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Ansh2925/leetcode_solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/Ansh2925/leetcode_solutions/tree/master/0067-add-binary) |
 | [0412-fizz-buzz](https://github.com/Ansh2925/leetcode_solutions/tree/master/0412-fizz-buzz) |
 | [0844-backspace-string-compare](https://github.com/Ansh2925/leetcode_solutions/tree/master/0844-backspace-string-compare) |
